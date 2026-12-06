@@ -1,0 +1,11 @@
+{
+  "monitored_folder": "C:/Users/YourName/Documents",
+  "top_files": 5,
+  "history_file": "history.json",
+  "history_limit": 100,
+  "text_log_file": "health_log.txt",
+  "thresholds": {
+    "disk_warning_free_percent": 20,
+    "disk_critical_free_percent": 10
+  }
+}
